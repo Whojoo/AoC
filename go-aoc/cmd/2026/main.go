@@ -12,7 +12,7 @@ func main() {
 		panic(err)
 	}
 
-	p1, p2, err := aoc2026.Day2(in)
+	p1, p2, err := aoc2026.Day3(in)
 	if err != nil {
 		panic(err)
 	}
